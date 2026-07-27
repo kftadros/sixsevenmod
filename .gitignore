@@ -1,1 +1,8 @@
-src/main/resources/assets/sixsevenmod/sounds/*.ogg
+build/
+.gradle/
+out/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+**/sounds/*.ogg
